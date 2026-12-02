@@ -7,14 +7,14 @@ area: 3,100 sq.ft
 services:
   - Interior Design
   - Custom Furniture
-heroImage: /src/assets/uploads/istockphoto-1396814518-612x612.jpg
+heroImage: /src/assets/uploads/projects-loft-eleven-hero.jpg
 heroImageAlt: Loft Eleven - white kitchen interior (placeholder photo)
 gallery:
-  - image: ../../assets/projects/loft-eleven/gallery-1.jpg
+  - image: /src/assets/uploads/projects-loft-eleven-gallery-1.jpg
     alt: Loft Eleven - lounge with layered textiles (placeholder photo)
-  - image: ../../assets/projects/loft-eleven/gallery-2.jpg
+  - image: /src/assets/uploads/projects-loft-eleven-gallery-2.jpg
     alt: Loft Eleven - kitchen island in pale timber (placeholder photo)
-  - image: ../../assets/projects/loft-eleven/gallery-3.jpg
+  - image: /src/assets/uploads/projects-loft-eleven-gallery-3.jpg
     alt: Loft Eleven - timber cabin retreat (placeholder photo)
 excerpt: An industrial shell reimagined as a warm, art-filled home for a young
   family of collectors.

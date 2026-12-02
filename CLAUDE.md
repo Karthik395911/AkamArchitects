@@ -130,7 +130,7 @@ heroImage, gallery, description, featured, featuredOrder
 - Categories: Residential, Commercial, Interior, Hospitality, Institutional.
 - Project pages and the Gallery page are both generated automatically from this collection - client never touches HTML.
 - `src/lib/site.ts` holds only structural config (routes, category list, site URL) - never editorial copy.
-- The AKAM logo variants live in `src/assets/logo/` (icon, white icon for dark navbar, full lockup for footer) and are referenced from `settings/site.md`.
+- The AKAM logo variants live in `src/assets/uploads/` (`logo-*.png`) (icon, white icon for dark navbar, full lockup for footer) and are referenced from `settings/site.md`.
 
 ---
 

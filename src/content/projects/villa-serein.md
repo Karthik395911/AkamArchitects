@@ -7,14 +7,14 @@ area: 4,800 sq.ft
 services:
   - Architecture
   - Interior Design
-heroImage: /src/assets/uploads/istockphoto-1396814518-612x612.jpg
+heroImage: /src/assets/uploads/projects-villa-serein-hero.jpg
 heroImageAlt: Villa Serein - brick residence with lawn (placeholder photo)
 gallery:
-  - image: ../../assets/projects/villa-serein/gallery-1.jpg
+  - image: /src/assets/uploads/projects-villa-serein-gallery-1.jpg
     alt: Villa Serein - house exterior at dusk (placeholder photo)
-  - image: ../../assets/projects/villa-serein/gallery-2.jpg
+  - image: /src/assets/uploads/projects-villa-serein-gallery-2.jpg
     alt: Villa Serein - cottage with garden fence (placeholder photo)
-  - image: ../../assets/projects/villa-serein/gallery-3.jpg
+  - image: /src/assets/uploads/projects-villa-serein-gallery-3.jpg
     alt: Villa Serein - stone wall with climbing greenery (placeholder photo)
 excerpt: A retirement home for two, organised around a still reflecting pool
   that anchors every room.

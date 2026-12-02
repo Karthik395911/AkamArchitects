@@ -1,7 +1,7 @@
 ---
 eyebrow: About Us
 heading: Two design disciplines, one studio.
-heroImage: ../../assets/about/hero.jpg
+heroImage: /src/assets/uploads/about-hero.jpg
 heroImageAlt: Glass facade reflections (placeholder photo)
 storyEyebrow: Our Story
 storyHeading: Founded on a simple conviction.
