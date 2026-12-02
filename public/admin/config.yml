@@ -11,6 +11,11 @@ publish_mode: simple
 media_folder: "src/assets/uploads"
 public_folder: "/src/assets/uploads"
 
+# Rejects camera originals before they reach the repo: they made builds time out
+# and Git Gateway could not load them for previews. Resize first (see README).
+media_library:
+  max_file_size: 3000000
+
 collections:
   - name: "projects"
     label: "Projects"
@@ -33,14 +38,14 @@ collections:
         name: "services"
         widget: "list"
         field: { label: "Service", name: "service", widget: "string" }
-      - { label: "Hero Image", name: "heroImage", widget: "image", hint: "At least 2400px wide, landscape (~16:10). This is the big full-width banner at the top of the project page." }
+      - { label: "Hero Image", name: "heroImage", widget: "image", hint: "At least 2400px wide, landscape (~16:10). This is the big full-width banner at the top of the project page. Max 3 MB." }
       - { label: "Hero Image Alt Text", name: "heroImageAlt", widget: "string", hint: "Describe the image for screen readers and SEO" }
       - label: "Gallery"
         name: "gallery"
         widget: "list"
         required: false
         fields:
-          - { label: "Image", name: "image", widget: "image", hint: "At least 1600px wide, landscape (~16:10) works best." }
+          - { label: "Image", name: "image", widget: "image", hint: "At least 1600px wide, landscape (~16:10) works best. Max 3 MB." }
           - { label: "Alt Text", name: "alt", widget: "string" }
       - { label: "Excerpt", name: "excerpt", widget: "text", hint: "One or two sentences shown on cards" }
       - { label: "Full Description", name: "description", widget: "text", hint: "Use a blank line between paragraphs" }
@@ -58,14 +63,14 @@ collections:
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Short Description", name: "description", widget: "text" }
       - { label: "Detail Page Intro", name: "detailIntro", widget: "text" }
-      - { label: "Image", name: "image", widget: "image", hint: "At least 1600px wide, landscape (~16:10)." }
+      - { label: "Image", name: "image", widget: "image", hint: "At least 1600px wide, landscape (~16:10). Max 3 MB." }
       - { label: "Image Alt Text", name: "imageAlt", widget: "string" }
       - label: "Gallery"
         name: "gallery"
         widget: "list"
         required: false
         fields:
-          - { label: "Image", name: "image", widget: "image", hint: "At least 1600px wide, landscape (~16:10)." }
+          - { label: "Image", name: "image", widget: "image", hint: "At least 1600px wide, landscape (~16:10). Max 3 MB." }
           - { label: "Alt Text", name: "alt", widget: "string" }
       - { label: "Order", name: "order", widget: "number", value_type: "int", default: 999, hint: "Lower numbers appear first" }
 
@@ -91,7 +96,7 @@ collections:
         fields:
           - { label: "Eyebrow", name: "eyebrow", widget: "string", required: false }
           - { label: "Heading", name: "heading", widget: "string" }
-          - { label: "Hero Image", name: "heroImage", widget: "image", hint: "At least 2400px wide, landscape (~16:10). Full-width banner." }
+          - { label: "Hero Image", name: "heroImage", widget: "image", hint: "At least 2400px wide, landscape (~16:10). Full-width banner. Max 3 MB." }
           - { label: "Hero Image Alt Text", name: "heroImageAlt", widget: "string" }
           - { label: "Story Eyebrow", name: "storyEyebrow", widget: "string", required: false }
           - { label: "Story Heading", name: "storyHeading", widget: "string", required: false }
@@ -122,7 +127,7 @@ collections:
               - { label: "Name", name: "name", widget: "string" }
               - { label: "Role", name: "role", widget: "string", required: false }
               - { label: "Bio", name: "bio", widget: "text", required: false }
-              - { label: "Photo", name: "photo", widget: "image", required: false, hint: "At least 1200px wide, portrait (~4:5)." }
+              - { label: "Photo", name: "photo", widget: "image", required: false, hint: "At least 1200px wide, portrait (~4:5). Max 3 MB." }
               - { label: "Photo Alt Text", name: "photoAlt", widget: "string", required: false }
 
   - name: "home"
@@ -135,7 +140,7 @@ collections:
           - { label: "Hero Eyebrow", name: "heroEyebrow", widget: "string", required: false }
           - { label: "Hero Heading", name: "heroHeading", widget: "string" }
           - { label: "Hero Subheading", name: "heroSubheading", widget: "string", required: false }
-          - { label: "Hero Image", name: "heroImage", widget: "image" }
+          - { label: "Hero Image", name: "heroImage", widget: "image", hint: "Max 3 MB, about 2400px wide." }
           - { label: "Hero Image Alt Text", name: "heroImageAlt", widget: "string" }
           - { label: "Hero Primary Button Label", name: "heroCtaPrimaryLabel", widget: "string", required: false }
           - { label: "Hero Primary Button Link", name: "heroCtaPrimaryHref", widget: "string", required: false }
@@ -148,7 +153,7 @@ collections:
           - { label: "About Preview Eyebrow", name: "aboutEyebrow", widget: "string", required: false }
           - { label: "About Preview Heading", name: "aboutHeading", widget: "string", required: false }
           - { label: "About Preview Body", name: "aboutBody", widget: "text", required: false }
-          - { label: "About Preview Image", name: "aboutImage", widget: "image", required: false }
+          - { label: "About Preview Image", name: "aboutImage", widget: "image", required: false, hint: "Max 3 MB, about 2400px wide." }
           - { label: "About Preview Image Alt Text", name: "aboutImageAlt", widget: "string", required: false }
           - { label: "Testimonials Eyebrow", name: "testimonialsEyebrow", widget: "string", required: false }
           - { label: "Testimonials Heading", name: "testimonialsHeading", widget: "string", required: false }
@@ -167,9 +172,9 @@ collections:
           - { label: "Tagline", name: "tagline", widget: "string" }
           - { label: "Meta Description", name: "description", widget: "text" }
           - { label: "Founded Year", name: "founded", widget: "number", value_type: "int" }
-          - { label: "Logo Icon", name: "logoIcon", widget: "image" }
-          - { label: "Logo Icon (for dark navbar)", name: "logoIconOnDark", widget: "image" }
-          - { label: "Full Logo Lockup", name: "logoFull", widget: "image" }
+          - { label: "Logo Icon", name: "logoIcon", widget: "image", hint: "PNG with transparency. Max 3 MB." }
+          - { label: "Logo Icon (for dark navbar)", name: "logoIconOnDark", widget: "image", hint: "PNG with transparency. Max 3 MB." }
+          - { label: "Full Logo Lockup", name: "logoFull", widget: "image", hint: "PNG with transparency. Max 3 MB." }
           - { label: "Logo Alt Text", name: "logoAlt", widget: "string" }
           - label: "Phone Numbers"
             name: "phones"
@@ -206,14 +211,14 @@ collections:
       - { label: "Eyebrow", name: "eyebrow", widget: "string", required: false }
       - { label: "Heading", name: "heading", widget: "string" }
       - { label: "Intro", name: "intro", widget: "text", required: false }
-      - { label: "Hero Image", name: "heroImage", widget: "image", required: false }
+      - { label: "Hero Image", name: "heroImage", widget: "image", required: false, hint: "Max 3 MB, about 2400px wide." }
       - { label: "Hero Image Alt Text", name: "heroImageAlt", widget: "string", required: false }
       - label: "Gallery"
         name: "gallery"
         widget: "list"
         required: false
         fields:
-          - { label: "Image", name: "image", widget: "image" }
+          - { label: "Image", name: "image", widget: "image", hint: "Max 3 MB, about 2400px wide." }
           - { label: "Alt Text", name: "alt", widget: "string" }
       - label: "Partners"
         name: "partners"
@@ -224,7 +229,7 @@ collections:
           - { label: "Name", name: "name", widget: "string" }
           - { label: "Role", name: "role", widget: "string", required: false }
           - { label: "Bio", name: "bio", widget: "text", required: false }
-          - { label: "Photo", name: "photo", widget: "image", required: false, hint: "At least 1200px wide, portrait (~4:5)." }
+          - { label: "Photo", name: "photo", widget: "image", required: false, hint: "At least 1200px wide, portrait (~4:5). Max 3 MB." }
           - { label: "Photo Alt Text", name: "photoAlt", widget: "string", required: false }
 
   - name: "legal"

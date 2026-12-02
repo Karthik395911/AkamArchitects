@@ -56,8 +56,9 @@ Markdown file under `src/content/`:
 - **Privacy Policy** → `src/content/legal/privacy-policy.md` (body is plain Markdown)
 - **Projects** → `src/content/projects/` (see below)
 
-Image fields in frontmatter are relative paths into `src/assets/` - drop a new image
-there and update the path. Commit + push, and the active deployment redeploys automatically.
+Image fields in frontmatter point into `src/assets/uploads/` (e.g.
+`/src/assets/uploads/villa-hero.jpg`) - the same folder the `/admin` CMS uploads to, so
+every image previews in the CMS. Drop a new image there and update the path. Commit + push, and the active deployment redeploys automatically.
 
 ## Adding a Project
 
@@ -76,12 +77,12 @@ generated automatically from `src/content/projects/`. To add a new project:
    year: 2025
    area: "4,000 sq.ft" # optional
    services: ["Architecture", "Interior Design"]
-   heroImage: "../../assets/projects/my-new-project/hero.jpg"
+   heroImage: "/src/assets/uploads/my-new-project-hero.jpg"
    heroImageAlt: "Descriptive alt text for the hero photo"
    gallery:
-     - image: "../../assets/projects/my-new-project/01.jpg"
+     - image: "/src/assets/uploads/my-new-project-01.jpg"
        alt: "Descriptive alt text"
-     - image: "../../assets/projects/my-new-project/02.jpg"
+     - image: "/src/assets/uploads/my-new-project-02.jpg"
        alt: "Descriptive alt text"
    excerpt: "One or two sentences used on cards and for SEO."
    description: |
@@ -112,14 +113,18 @@ Two empty-content behaviours are built in:
 
 ## Updating Images
 
-- Store original/optimized images under `src/assets/` (for content-collection images,
-  alongside each project, e.g. `src/assets/projects/<slug>/`). Astro's image pipeline
+- All content images live flat in `src/assets/uploads/` (the CMS media folder). Astro's image pipeline
   automatically generates responsive sizes, converts formats, and prevents layout shift
   for anything referenced through `heroImage`/`gallery` in frontmatter or the `<Image />`
   component.
 - Never commit unoptimized camera originals - resize and compress before adding to the
-  repo (originals should stay on the studio NAS).
-- The AKAM logo variants live in `src/assets/logo/` and are referenced from
+  repo (originals should stay on the studio NAS). Export at about 2400px on the long edge
+  (phone "Medium/Large" export, or https://squoosh.app). The CMS rejects files over 3 MB.
+- Images added outside the CMS: run `npm run optimize-images` before committing. It caps
+  the long edge at 2400px and strips metadata (incl. phone GPS) in place, keeping filenames.
+- Never delete an image from the CMS Media library while a page still uses it. The CMS
+  does not check, and a missing image fails the build, so nothing deploys until it is fixed.
+- The AKAM logo variants (`logo-*.png` in `src/assets/uploads/`) are referenced from
   `src/content/settings/site.md` - swap the files or the paths there to update the logo
   everywhere (navbar, footer, social share image, structured data) at once.
 

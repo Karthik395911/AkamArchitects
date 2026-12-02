@@ -8,14 +8,14 @@ services:
   - Architecture
   - Interior Design
   - Landscape Consultation
-heroImage: /src/assets/uploads/istockphoto-1396814518-612x612.jpg
+heroImage: /src/assets/uploads/projects-villa-noir-hero.jpg
 heroImageAlt: Villa Noir - residence exterior at dusk (placeholder photo)
 gallery:
-  - image: ../../assets/projects/villa-noir/gallery-1.jpg
+  - image: /src/assets/uploads/projects-villa-noir-gallery-1.jpg
     alt: Villa Noir - bright living space with open staircase (placeholder photo)
-  - image: ../../assets/projects/villa-noir/gallery-2.jpg
+  - image: /src/assets/uploads/projects-villa-noir-gallery-2.jpg
     alt: Villa Noir - minimal white kitchen (placeholder photo)
-  - image: ../../assets/projects/villa-noir/gallery-3.jpg
+  - image: /src/assets/uploads/projects-villa-noir-gallery-3.jpg
     alt: Villa Noir - rooftop pool terrace at night (placeholder photo)
 excerpt: A private residence built around a sequence of shaded courtyards, where
   raw concrete meets warm timber.
