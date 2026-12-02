@@ -64,6 +64,7 @@ collections:
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Short Description", name: "description", widget: "text" }
       - { label: "Detail Page Intro", name: "detailIntro", widget: "text" }
+      - { label: "Detail Page Body", name: "body", widget: "markdown", required: false, hint: "Main text on the expertise page. Use Heading 2 for section titles and bullet lists for services." }
       - { label: "Image", name: "image", widget: "image", media_library: { config: { max_file_size: 3000000 } }, hint: "At least 1600px wide, landscape (~16:10). Max 3 MB." }
       - { label: "Image Alt Text", name: "imageAlt", widget: "string" }
       - label: "Gallery"

@@ -23,15 +23,6 @@ const paragraphs = (text) =>
     .split(/\n\s*\n/)
     .filter(Boolean)
     .map((p, i) => h("p", { key: i }, p.trim()));
-// Plain markdown body without a CMS field (expertise): headings + paragraphs are enough here.
-const simpleMarkdown = (text) =>
-  (text || "")
-    .trim()
-    .split(/\n\s*\n/)
-    .filter(Boolean)
-    .map((block, i) =>
-      block.startsWith("## ") ? h("h2", { key: i }, block.slice(3)) : h("p", { key: i }, block.trim()),
-    );
 const note = (text) =>
   h("p", { className: "mt-6 border border-dashed border-hairline p-4 text-sm text-stone" }, text);
 
@@ -234,7 +225,7 @@ const ProjectPreview = ({ entry, getAsset }) => {
   );
 };
 
-const ExpertisePreview = ({ entry, getAsset }) => {
+const ExpertisePreview = ({ entry, getAsset, widgetFor }) => {
   const d = (k) => data(entry, k);
   return h(
     "div",
@@ -261,7 +252,7 @@ const ExpertisePreview = ({ entry, getAsset }) => {
         h("p", { className: `mt-6 ${labelCls}` }, "How We Help"),
         h("p", { className: "mt-4 max-w-xs text-sm leading-relaxed text-stone" }, d("description")),
       ),
-      h("div", { className: `max-w-2xl ${proseCls}` }, simpleMarkdown(d("body"))),
+      h("div", { className: `max-w-2xl ${proseCls}` }, widgetFor("body")),
     ),
     (d("gallery") || []).length > 0 &&
       h(
