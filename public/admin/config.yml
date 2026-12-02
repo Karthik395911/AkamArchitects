@@ -9,7 +9,10 @@ backend:
 
 publish_mode: simple
 media_folder: "src/assets/uploads"
-public_folder: "/src/assets/uploads"
+# Must stay relative: Decap treats any path starting with "/" as a site URL and
+# fetches it from the live site (404) instead of reading the file from the repo.
+# Astro resolves this relative to each src/content/<dir>/<file>.md entry.
+public_folder: "../../assets/uploads"
 # Every image field sets media_library.config.max_file_size (3 MB): camera originals
 # made builds time out and Git Gateway could not load them for previews.
 # Decap only supports this limit per field, not globally.

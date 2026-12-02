@@ -2,14 +2,14 @@
 title: "Architectural Model-Making Services"
 description: "Physical architectural models for concept study, presentations, approvals, sales, and design communication."
 detailIntro: "Architectural models make space understandable, giving clients and teams a clear physical reference for scale and form."
-image: "/src/assets/uploads/expertise-architectural-model-making-services-card.jpg"
+image: "../../assets/uploads/expertise-architectural-model-making-services-card.jpg"
 imageAlt: "Architect working on a physical architectural model"
 gallery:
-  - image: "/src/assets/uploads/expertise-architectural-model-making-services-gallery-1.jpg"
+  - image: "../../assets/uploads/expertise-architectural-model-making-services-gallery-1.jpg"
     alt: "Miniature model house on a table"
-  - image: "/src/assets/uploads/expertise-architectural-model-making-services-gallery-2.jpg"
+  - image: "../../assets/uploads/expertise-architectural-model-making-services-gallery-2.jpg"
     alt: "3D architectural visualization on screen"
-  - image: "/src/assets/uploads/expertise-architectural-model-making-services-gallery-3.jpg"
+  - image: "../../assets/uploads/expertise-architectural-model-making-services-gallery-3.jpg"
     alt: "Reviewing a design plan alongside a model"
 order: 10
 ---

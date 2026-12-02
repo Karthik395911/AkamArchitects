@@ -8,14 +8,14 @@ services:
   - Architecture
   - Planning
   - Construction
-heroImage: /src/assets/uploads/projects-the-monolith-office-hero.jpg
+heroImage: ../../assets/uploads/projects-the-monolith-office-hero.jpg
 heroImageAlt: The Monolith Office - high-rise tower facade (placeholder photo)
 gallery:
-  - image: /src/assets/uploads/projects-the-monolith-office-gallery-1.jpg
+  - image: ../../assets/uploads/projects-the-monolith-office-gallery-1.jpg
     alt: The Monolith Office - glass towers from street level (placeholder photo)
-  - image: /src/assets/uploads/projects-the-monolith-office-gallery-2.jpg
+  - image: ../../assets/uploads/projects-the-monolith-office-gallery-2.jpg
     alt: The Monolith Office - skyscraper facades (placeholder photo)
-  - image: /src/assets/uploads/projects-the-monolith-office-gallery-3.jpg
+  - image: ../../assets/uploads/projects-the-monolith-office-gallery-3.jpg
     alt: The Monolith Office - city business district at night (placeholder photo)
 excerpt: A seven-storey workplace conceived as a single sculpted mass, tempered
   by deep shading and a planted podium.

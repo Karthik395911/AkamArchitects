@@ -6,9 +6,9 @@ description: AKAM Architects & Construction designs sustainable, design-led
   residential, commercial, and institutional projects from their studio in
   Areekode, Kerala.
 founded: 2019
-logoIcon: /src/assets/uploads/logo-akam-icon.png
-logoIconOnDark: /src/assets/uploads/logo-akam-icon-white.png
-logoFull: /src/assets/uploads/logo-akam-logo.png
+logoIcon: ../../assets/uploads/logo-akam-icon.png
+logoIconOnDark: ../../assets/uploads/logo-akam-icon-white.png
+logoFull: ../../assets/uploads/logo-akam-logo.png
 logoAlt: AKAM Architects logo
 phones:
   - number: +91 94976 42135

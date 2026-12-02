@@ -8,50 +8,50 @@ services:
   - Architecture
   - Interior
   - Construction
-heroImage: /src/assets/uploads/dsc08090.jpg
+heroImage: ../../assets/uploads/dsc08090.jpg
 heroImageAlt: Cape Shore Resort - guest suite interior (placeholder photo)
 gallery:
-  - image: /src/assets/uploads/dsc08113.jpg
+  - image: ../../assets/uploads/dsc08113.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/dsc08112.jpg
+  - image: ../../assets/uploads/dsc08112.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/dsc08106.jpg
+  - image: ../../assets/uploads/dsc08106.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/dsc08105.jpg
+  - image: ../../assets/uploads/dsc08105.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/dsc08103.jpg
+  - image: ../../assets/uploads/dsc08103.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/dsc08101.jpg
+  - image: ../../assets/uploads/dsc08101.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/dsc08097.jpg
+  - image: ../../assets/uploads/dsc08097.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/dsc08079.jpg
+  - image: ../../assets/uploads/dsc08079.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/dsc08076.jpg
+  - image: ../../assets/uploads/dsc08076.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/dsc08071.jpg
+  - image: ../../assets/uploads/dsc08071.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/dsc08070.jpg
+  - image: ../../assets/uploads/dsc08070.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/dsc08068.jpg
+  - image: ../../assets/uploads/dsc08068.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/dsc08067.jpg
+  - image: ../../assets/uploads/dsc08067.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/dsc08061.jpg
+  - image: ../../assets/uploads/dsc08061.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/20260718_115314.jpg
+  - image: ../../assets/uploads/20260718_115314.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/20260718_115057.jpg
+  - image: ../../assets/uploads/20260718_115057.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/20260718_115041.jpg
+  - image: ../../assets/uploads/20260718_115041.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/20260718_115025.jpg
+  - image: ../../assets/uploads/20260718_115025.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/20260718_115006.jpg
+  - image: ../../assets/uploads/20260718_115006.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/20260718_114957.jpg
+  - image: ../../assets/uploads/20260718_114957.jpg
     alt: JITHIN RESIDENCE
-  - image: /src/assets/uploads/dsc08090.jpg
+  - image: ../../assets/uploads/dsc08090.jpg
     alt: JITHIN RESIDENCE
 excerpt: Contemporary living rooted in tropical simplicity, material honesty,
   and thoughtful spatial planning.

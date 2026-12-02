@@ -4,7 +4,7 @@ heroHeading: Architecture that breathes.
 heroSubheading: At AKAM Architects, we create thoughtful, sustainable
   architecture that balances light, nature, and functionality—creating enduring
   spaces for modern living.
-heroImage: /src/assets/uploads/dsc08090.jpg
+heroImage: ../../assets/uploads/dsc08090.jpg
 heroImageAlt: Modern multi-level villa exterior (placeholder photo)
 heroCtaPrimaryLabel: View Projects
 heroCtaPrimaryHref: /projects
@@ -20,7 +20,7 @@ aboutBody: Founded by Ar. Karthik and Ar. Anakha, AKAM Architects integrates
   architecture, product design, and lighting design to create spaces that are
   sustainable, timeless, and deeply connected to their environment. Every
   project is shaped by climate, context, and the people who inhabit it.
-aboutImage: /src/assets/uploads/about-hero.jpg
+aboutImage: ../../assets/uploads/about-hero.jpg
 aboutImageAlt: Glass facade reflections (placeholder photo)
 testimonialsEyebrow: Client Voices
 testimonialsHeading: What it's like to build with us.

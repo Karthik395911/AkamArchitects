@@ -2,14 +2,14 @@
 title: "Lighting Design Services"
 description: "Layered architectural lighting for homes, workplaces, hospitality spaces, and exterior environments."
 detailIntro: "Lighting is treated as part of the architecture, shaping mood, comfort, visibility, and the way materials are experienced."
-image: "/src/assets/uploads/expertise-lighting-design-services-card.jpg"
+image: "../../assets/uploads/expertise-lighting-design-services-card.jpg"
 imageAlt: "Contemporary pendant lamp in a minimalist interior"
 gallery:
-  - image: "/src/assets/uploads/expertise-lighting-design-services-gallery-1.jpg"
+  - image: "../../assets/uploads/expertise-lighting-design-services-gallery-1.jpg"
     alt: "Pendant lights illuminating an interior space"
-  - image: "/src/assets/uploads/expertise-lighting-design-services-gallery-2.jpg"
+  - image: "../../assets/uploads/expertise-lighting-design-services-gallery-2.jpg"
     alt: "Pendant lamps used as a lighting feature"
-  - image: "/src/assets/uploads/expertise-lighting-design-services-gallery-3.jpg"
+  - image: "../../assets/uploads/expertise-lighting-design-services-gallery-3.jpg"
     alt: "Pendant lamp against a warm-toned ceiling"
 order: 7
 ---

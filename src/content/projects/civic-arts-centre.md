@@ -8,15 +8,15 @@ services:
   - Architecture
   - Planning
   - Construction
-heroImage: /src/assets/uploads/projects-civic-arts-centre-hero.jpg
+heroImage: ../../assets/uploads/projects-civic-arts-centre-hero.jpg
 heroImageAlt: Civic Arts Centre - sculptural civic building over water (placeholder photo)
 gallery:
-  - image: /src/assets/uploads/projects-civic-arts-centre-gallery-1.jpg
+  - image: ../../assets/uploads/projects-civic-arts-centre-gallery-1.jpg
     alt: Civic Arts Centre - engineers reviewing drawings on site (placeholder
       photo)
-  - image: /src/assets/uploads/projects-civic-arts-centre-gallery-2.jpg
+  - image: ../../assets/uploads/projects-civic-arts-centre-gallery-2.jpg
     alt: Civic Arts Centre - construction site with crane (placeholder photo)
-  - image: /src/assets/uploads/projects-civic-arts-centre-gallery-3.jpg
+  - image: ../../assets/uploads/projects-civic-arts-centre-gallery-3.jpg
     alt: Civic Arts Centre - historic town facades (placeholder photo)
 excerpt: A public arts campus for a state cultural trust, built around a
   folded-roof exhibition hall and open civic plaza.

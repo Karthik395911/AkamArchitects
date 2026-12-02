@@ -57,7 +57,7 @@ Markdown file under `src/content/`:
 - **Projects** → `src/content/projects/` (see below)
 
 Image fields in frontmatter point into `src/assets/uploads/` (e.g.
-`/src/assets/uploads/villa-hero.jpg`) - the same folder the `/admin` CMS uploads to, so
+`../../assets/uploads/villa-hero.jpg`) - the same folder the `/admin` CMS uploads to, so
 every image previews in the CMS. Drop a new image there and update the path. Commit + push, and the active deployment redeploys automatically.
 
 ## Adding a Project
@@ -77,12 +77,12 @@ generated automatically from `src/content/projects/`. To add a new project:
    year: 2025
    area: "4,000 sq.ft" # optional
    services: ["Architecture", "Interior Design"]
-   heroImage: "/src/assets/uploads/my-new-project-hero.jpg"
+   heroImage: "../../assets/uploads/my-new-project-hero.jpg"
    heroImageAlt: "Descriptive alt text for the hero photo"
    gallery:
-     - image: "/src/assets/uploads/my-new-project-01.jpg"
+     - image: "../../assets/uploads/my-new-project-01.jpg"
        alt: "Descriptive alt text"
-     - image: "/src/assets/uploads/my-new-project-02.jpg"
+     - image: "../../assets/uploads/my-new-project-02.jpg"
        alt: "Descriptive alt text"
    excerpt: "One or two sentences used on cards and for SEO."
    description: |
