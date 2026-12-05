@@ -1,39 +1,53 @@
 ---
-title: Loft Eleven
-category: Interior
-location: Kochi, Kerala
-year: 2024
-area: 3,100 sq.ft
+title: Ashtami Residence
+category: Residential
+location: Nedumangad, Trivandrum
+year: 2026
+area: 1920 Sqft.
 services:
+  - Architecture
+  - Planning
+  - Exterior Design
   - Interior Design
-  - Custom Furniture
-heroImage: ../../assets/uploads/projects-loft-eleven-hero.jpg
-heroImageAlt: Loft Eleven - white kitchen interior (placeholder photo)
+heroImage: ../../assets/uploads/10.png
+heroImageAlt: Ashtami residence
 gallery:
-  - image: ../../assets/uploads/projects-loft-eleven-gallery-1.jpg
-    alt: Loft Eleven - lounge with layered textiles (placeholder photo)
-  - image: ../../assets/uploads/projects-loft-eleven-gallery-2.jpg
-    alt: Loft Eleven - kitchen island in pale timber (placeholder photo)
-  - image: ../../assets/uploads/projects-loft-eleven-gallery-3.jpg
-    alt: Loft Eleven - timber cabin retreat (placeholder photo)
-excerpt: An industrial shell reimagined as a warm, art-filled home for a young
-  family of collectors.
-description: >
-  Loft Eleven occupies the top floor of a converted warehouse, and the interior
-  design brief
+  - image: ../../assets/uploads/ashtami_front.webp
+    alt: .
+  - image: ../../assets/uploads/ashtami_perspective.webp
+    alt: .
+  - image: ../../assets/uploads/ashtami_balcony.webp
+    alt: .
+excerpt: Designed for Ashtami, Sreejith and their young son, this 1,920 sq. ft.
+  residence is a contemporary interpretation of traditional Kerala architecture.
+  Terracotta-tiled roofs, warm timber finishes, earthy textures and thoughtfully
+  layered spaces create an intimate family home. With its double-height
+  interiors, mezzanine lounge and landscaped balconies, the residence celebrates
+  natural light, spatial connectivity and the warmth of everyday family living.
+description: >-
+  The Ashtami Residence is a thoughtfully designed 1,920 sq. ft. family home set
+  within a compact 6.225-cent plot, envisioned for Ashtami, Sreejith and their
+  five-year-old son. The design explores the harmony between traditional Kerala
+  architecture and contemporary living, creating a home that evolves alongside
+  the family.
 
-  was to soften an industrial shell without erasing its character. Exposed services, steel
 
-  beams, and polished concrete floors stay visible, layered against fluted oak joinery, linen
-
-  upholstery, and a considered lighting plan that shifts from bright and functional by day to
-
-  soft and gallery-like by night.
+  The exterior is defined by an interplay of terracotta-tiled sloping roofs, contemporary geometric volumes, textured grey surfaces and warm timber detailing. Projecting bay windows, terracotta jaali blocks, triangular gable glazing and landscaped balconies establish a distinctive architectural identity while responding to the tropical setting.
 
 
-  Every piece of built-in furniture was custom-designed for the space, from the kitchen island
+  The spatial planning extends beyond conventional two-storey living through the introduction of a mezzanine level. A double-height dining area forms the heart of the residence, creating visual connections between floors and encouraging family interaction. The open-riser timber staircase, complemented by integrated greenery, enhances the perception of space within the compact footprint.
 
-  to the mezzanine bookcase, so the loft feels tailored rather than furnished.
+
+  The interiors embrace an earthy vernacular aesthetic, combining olive-green textured walls, natural timber tones, patterned flooring, traditional floral fabrics and terracotta screens. The pitched living room ceiling and expansive windows allow natural daylight to enrich the interiors, creating an ever-changing interplay of light, shadow and texture.
+
+
+  The open kitchen and breakfast counter encourage shared family experiences, while personalised bedrooms, integrated study areas and window seating offer comfortable spaces for relaxation, learning and personal growth.
+
+
+  Nature remains an integral part of the architectural experience. An intimate landscaped patio with recessed arched niches, built-in seating and tropical greenery provides a peaceful retreat. The stepped balcony, with its integrated planters and warm flooring, extends the living environment outdoors.
+
+
+  Designed by AKAM Architects, the Ashtami Residence demonstrates that architectural richness is not defined by scale, but by thoughtful spatial relationships, material sensitivity and meaningful human experiences. It is a home rooted in tradition, connected to nature and designed to grow with its family.
 featured: true
 featuredOrder: 3
 ---
